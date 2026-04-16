@@ -34,6 +34,152 @@
     font-display: swap;
 }
 
-/* body{
-    background-color: blue;
-} */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  line-height: 1.6;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.hero {
+  padding: 20px;
+  background:#1f8a9b;
+}
+
+.hero-image {
+  position: relative;
+}
+
+.hero-image img {
+  width: 100%;
+  display: block;
+  border-radius: 6px;
+}
+
+.hero-image h1 {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  color: white;
+  font-size: 28px;
+}
+
+.hero-content {
+  background: white;
+  padding: 20px;
+  margin-top: 10px;
+  border-radius: 6px;
+}
+
+.hero-content h2 {
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  margin-bottom: 15px;
+}
+
+.social-links {
+  display: flex;
+  gap: 15px;
+}
+
+.social-links img {
+  width: 24px;
+  height: 24px;
+}
+
+.projects {
+  padding: 20px;
+}
+
+.projects h2 {
+  margin-bottom: 20px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.project-card {
+  background: white;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.project-image {
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+}
+
+.red {
+  background: #b91c1c;
+}
+
+.green {
+  background: #4f7942;
+}
+.purple{
+    background:purple ;
+}
+.blue{
+    background: blue;
+}
+.orange{
+    background: orange;
+}
+.yellow{
+    background: rgb(156, 156, 7);
+}
+
+.project-content {
+  padding: 15px;
+}
+
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.project-links img {
+  width: 18px;
+  margin-left: 8px;
+}
+
+.contact {
+  background: #1f8a9b;
+  color: white;
+  padding: 20px;
+}
+
+.contact-text p {
+  margin: 10px 0;
+}
+
+.contact-image img {
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 6px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  background: #eee;
+}

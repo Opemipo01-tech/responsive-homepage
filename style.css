@@ -186,7 +186,6 @@ footer {
   background: #eee;
 }
 
-/* Tablet */
 @media (min-width: 768px) {
   .project-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -199,6 +198,7 @@ footer {
   .hero-content {
     flex: 1;
   }
+  
     .contact {
     display: flex;
     gap: 20px;
@@ -212,8 +212,33 @@ footer {
 }
 
 /* Desktop */
-/* @media (min-width: 1024px) {
+@media (min-width: 1024px) {
   .project-grid {
     grid-template-columns: repeat(3, 1fr);
   }
-} */
+   .hero {
+    display: flex;
+    align-items: center;
+  }
+
+  .hero-image,
+  .hero-content {
+    flex: 1;
+  }
+
+  .hero-image h1 {
+    font-size: 36px;
+  }
+
+    .contact {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+  } 
+
+  .contact-text,
+  .contact-image {
+    flex: 1;
+  }
+}

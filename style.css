@@ -72,9 +72,11 @@ body {
 
 .hero-content {
   background: white;
+  color: black;
   padding: 20px;
   margin-top: 10px;
   border-radius: 6px;
+
 }
 
 .hero-content h2 {
@@ -183,3 +185,35 @@ footer {
   font-size: 14px;
   background: #eee;
 }
+
+/* Tablet */
+@media (min-width: 768px) {
+  .project-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .hero{
+    display: flex;
+    gap: 20px;
+  }
+  .hero-image,
+  .hero-content {
+    flex: 1;
+  }
+    .contact {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .contact-text,
+  .contact-image {
+    flex: 1;
+  }
+}
+
+/* Desktop */
+/* @media (min-width: 1024px) {
+  .project-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+} */
